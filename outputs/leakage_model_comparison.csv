@@ -1,0 +1,3 @@
+variant,test_auc,largest_abs_coefficient,median_abs_other_coefficients
+clean,0.8599220358929096,0.9390078218576935,0.41046834122995435
+with_leaks,1.0,3.6444680243718826,0.17087949841564443

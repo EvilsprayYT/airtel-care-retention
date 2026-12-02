@@ -1,0 +1,13 @@
+feature,coefficient
+tenure_months,-0.4280450697734685
+monthly_charges_inr,0.8941881366190739
+support_calls_30d,0.33165567749529046
+autopay,-0.41046834122995435
+tickets_90d,0.6112024427814289
+avg_resolution_hours,-0.06355309399099962
+high_priority_tickets,0.04499902087151861
+usage_change_pct,-0.9390078218576935
+usage_3m_avg_gb,-0.25680093478140287
+line_mobile,-0.13332883534576706
+contract_one-year,-0.4340289890737048
+contract_two-year,-0.5591137602197493
